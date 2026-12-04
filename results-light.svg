@@ -1,25 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 190" width="880" height="190" role="img" aria-label="Three results: 18 of 18 genomes reassembled; 52 of 62 differentially expressed genes recovered; C-index early fusion 0.575, clinical only 0.598, MOFA+ 0.611">
-<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#1f2328}.n{font-size:26px;font-weight:700}.c{font-size:13px}.m{font-size:12px;fill:#59636e}.v{font-size:12px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}</style>
-<text class="n" x="0" y="26">18 / 18</text><text class="c" x="0" y="48">genomes reassembled from raw reads</text>
-<circle cx="8" cy="78" r="7" fill="#0b7a75"/>
-<circle cx="32" cy="78" r="7" fill="#0b7a75"/>
-<circle cx="56" cy="78" r="7" fill="#0b7a75"/>
-<circle cx="80" cy="78" r="7" fill="#0b7a75"/>
-<circle cx="104" cy="78" r="7" fill="#0b7a75"/>
-<circle cx="128" cy="78" r="7" fill="#0b7a75"/>
-<circle cx="152" cy="78" r="7" fill="#0b7a75"/>
-<circle cx="176" cy="78" r="7" fill="#0b7a75"/>
-<circle cx="200" cy="78" r="7" fill="#0b7a75"/>
-<circle cx="8" cy="102" r="7" fill="#0b7a75"/>
-<circle cx="32" cy="102" r="7" fill="#0b7a75"/>
-<circle cx="56" cy="102" r="7" fill="#0b7a75"/>
-<circle cx="80" cy="102" r="7" fill="#0b7a75"/>
-<circle cx="104" cy="102" r="7" fill="#0b7a75"/>
-<circle cx="128" cy="102" r="7" fill="#0b7a75"/>
-<circle cx="152" cy="102" r="7" fill="#0b7a75"/>
-<circle cx="176" cy="102" r="7" fill="#0b7a75"/>
-<circle cx="200" cy="102" r="7" fill="#0b7a75"/>
-<text class="m" x="0" y="150">Each dot is one genome.</text><text class="m" x="0" y="168">Study: Tufail et al. 2026</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 190" width="880" height="190" role="img" aria-label="Three results: 52 of 62 differentially expressed genes recovered; C-index early fusion 0.575, clinical only 0.598, MOFA+ 0.611; a hybrid genome assembly workflow in seven stages">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#1f2328}.n{font-size:26px;font-weight:700}.c{font-size:13px}.m{font-size:12px;fill:#59636e}.v{font-size:12px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}.s{font-size:12px}</style>
+<g transform="translate(-290 0)">
 <text class="n" x="290" y="26">52 / 62</text><text class="c" x="290" y="48">differentially expressed genes recovered</text>
 <circle cx="296" cy="72" r="5.5" fill="#0b7a75"/>
 <circle cx="313" cy="72" r="5.5" fill="#0b7a75"/>
@@ -94,5 +75,21 @@
 <text class="m" x="612" y="127">MOFA+</text><rect x="704" y="118" width="108" height="10" rx="-23" fill="#e6e9ec"/><rect x="704" y="118" width="65.5" height="10" rx="-23" fill="#0b7a75"/>
 <path d="M740.7 123H798.3M740.7 119v8M798.3 119v8" stroke="#1f2328" stroke-width="1.2" fill="none"/>
 <text class="v" x="820" y="127">0.611</text>
-<text class="m" x="612" y="150">Axis 0.52 to 0.67. Line: 95% interval.</text><text class="m" x="612" y="168">TCGA-LUAD, 440 patients</text>
+<text class="m" x="612" y="150">Axis 0.52 to 0.67. Line: 95% interval.</text><text class="m" x="612" y="168">Against clinical only: +0.012 (interval includes 0).</text>
+</g>
+<g transform="translate(626 0)">
+<text class="n" x="0" y="26">7 stages</text><text class="c" x="0" y="48">reads in, annotated genome out</text>
+<path d="M5 72V123H118V72H135" stroke="#59636e" stroke-width="1.2" fill="none" opacity=".0"/>
+<path d="M5 72V123" stroke="#0b7a75" stroke-width="1.4" fill="none" opacity=".55"/>
+<path d="M5 123V134H122V72H135" stroke="#0b7a75" stroke-width="1.4" fill="none" opacity=".55" stroke-dasharray="3 3"/>
+<path d="M135 72V106" stroke="#0b7a75" stroke-width="1.4" fill="none" opacity=".55"/>
+<circle cx="5" cy="72" r="4.5" fill="#0b7a75"/><text class="s" x="17" y="76">Read QC</text>
+<circle cx="5" cy="89" r="4.5" fill="#0b7a75"/><text class="s" x="17" y="93">Assembly</text>
+<circle cx="5" cy="106" r="4.5" fill="#0b7a75"/><text class="s" x="17" y="110">Quality checks</text>
+<circle cx="5" cy="123" r="4.5" fill="#0b7a75"/><text class="s" x="17" y="127">Annotation</text>
+<circle cx="135" cy="72" r="4.5" fill="#0b7a75"/><text class="s" x="147" y="76">Plasmids</text>
+<circle cx="135" cy="89" r="4.5" fill="#0b7a75"/><text class="s" x="147" y="93">AMR genes</text>
+<circle cx="135" cy="106" r="4.5" fill="#0b7a75"/><text class="s" x="147" y="110">Prophages</text>
+<text class="m" x="0" y="150">Bash scripts or Nextflow (17 modules).</text><text class="m" x="0" y="168">Result: 10 and 4 contigs, &gt;99% complete.</text>
+</g>
 </svg>
