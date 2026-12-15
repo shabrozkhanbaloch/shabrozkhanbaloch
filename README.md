@@ -1,44 +1,28 @@
-# Shabroz Khan Baloch
+<img src="art/header.svg" width="100%" alt="Shabroz Khan Baloch. Computational biologist and bioinformatician in London. I reproduce published results by recomputing the analysis from the raw sequencing reads. A portrait drawn in the letters A, C, G and T.">
 
-**Bioinformatician in London.**
+<p align="center">
+  <a href="https://shabrozkhanbaloch.github.io/">Personal page</a> ·
+  <a href="https://www.linkedin.com/in/shabroz-khan-baloch">LinkedIn</a> ·
+  <a href="https://orcid.org/0009-0005-4812-4840">ORCID</a> ·
+  <a href="https://shabrozkhanbaloch.github.io/#contact">Request a quotation</a>
+</p>
 
-**I reproduce published results by computational analysis, starting from the
-raw sequencing reads.**<br>
-**I write my own analyses so that someone else can reproduce them.**
+<img src="art/about.svg" width="100%" alt="Timeline. 2026: personal site with services by quotation; lung cancer multi-omics, MOFA+ beats early fusion by 0.036 C-index; glioma multi-omics, two shared factors separate three subtypes; Arabidopsis RNA-seq reproduction, the paper's seven top genes for winter all in the top eight; MSc Bioinformatics with Distinction, University of West London. November 2026: hybrid genome assembly pipeline, bash or Nextflow, 17 modules; RNA-seq reproduction, 52 of 62 published genes recovered. December 2025: first commit. November 2025: Bioinformatics ka Chilla, Codanics, a one-year hands-on programme. 2024: BSc (Hons) Computing, First Class, Arden Achiever Prize. 2020: HND in Computing, New City College, London.">
 
-[Personal page](https://shabrozkhanbaloch.github.io/) ·
-[LinkedIn](https://www.linkedin.com/in/shabroz-khan-baloch) ·
-[ORCID](https://orcid.org/0009-0005-4812-4840)
+<img src="art/stack.svg" width="100%" alt="Tools drawn as a plasmid map. Languages: R, Python, Bash, Nextflow. Tools: Snakemake, Docker, conda, renv, Git, Linux, Make. Methods: DESeq2, MOFA+, DIABLO, QIIME 2, Unicycler, Cox models.">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="results-dark.svg">
-  <img src="results-light.svg" width="100%" alt="Three results. 52 of 62 differentially expressed genes recovered (Prasse et al. 2017). C-index in lung cancer survival (TCGA-LUAD, 440 patients): early fusion 0.575, clinical only 0.598, MOFA+ 0.611; MOFA+ gains 0.036 over early fusion and 0.012 over clinical only, where the interval includes zero. A hybrid genome assembly workflow in seven stages: read QC, assembly, quality checks, annotation, plasmids, AMR genes, prophages; two Bacteroides isolates came out in 10 and 4 contigs, above 99% complete.">
-</picture>
+Also used: `READemption` `salmon` `fgsea` `minimap2` `bcftools` `fastp` `MultiQC` `Bakta` `Prokka` `CheckM2` `BUSCO` `QUAST` `Plassembler` `ABRicate` `geNomad` `GSEA` `XGBoost` `pytest` `Cytoscape`
 
-## Where to look
+<p>
+  <a href="https://github.com/shabrozkhanbaloch/rnaseq_analysis"><img src="art/card1.svg" width="49%" alt="rnaseq_analysis: a published RNA-seq study rerun from its raw reads; 52 of 62 genes recovered, r = 0.94."></a>
+  <a href="https://github.com/shabrozkhanbaloch/luad-multiomics"><img src="art/card2.svg" width="49%" alt="luad-multiomics: survival prediction in lung cancer; C-index early fusion 0.575, clinical only 0.598, MOFA+ 0.611."></a>
+  <a href="https://github.com/shabrozkhanbaloch/tcga-lgg-multiomics"><img src="art/card3.svg" width="49%" alt="tcga-lgg-multiomics: RNA and DNA methylation in 508 glioma patients; 150 of 152 held-out patients classified correctly."></a>
+  <a href="https://github.com/shabrozkhanbaloch/hybrid_genome_assembly_guide"><img src="art/card4.svg" width="49%" alt="hybrid_genome_assembly_guide: Illumina and Nanopore reads to a finished genome; 10 and 4 contigs against 59 and 68 from short reads alone, above 99% complete."></a>
+  <a href="https://github.com/shabrozkhanbaloch/arabidopsis-flowering-rnaseq"><img src="art/card5.svg" width="98%" alt="arabidopsis-flowering-rnaseq: a published plant RNA-seq study rerun from 24 samples with Snakemake, salmon and DESeq2; the paper's seven top genes for winter cold are all in the top eight. Fold change with cold: FLM 15 down, TSF 13 up, FLC 66 down, MAF3 10 down, SOC1 3.9 up, AGL19 6.7 up, FT 8.2 up."></a>
+</p>
 
-| Repository | What it is | Built with |
-| :--- | :--- | :--- |
-| [rnaseq_analysis](https://github.com/shabrozkhanbaloch/rnaseq_analysis) | The RNA-seq reproduction (52 / 62), from raw reads to figures | Bash, R, Docker |
-| [luad-multiomics](https://github.com/shabrozkhanbaloch/luad-multiomics) | Multi-omics survival analysis with three external validation cohorts; data on [Zenodo](https://doi.org/10.5281/zenodo.24509337) | Python, R, make, pytest |
-| [tcga-lgg-multiomics](https://github.com/shabrozkhanbaloch/tcga-lgg-multiomics) | RNA-seq and DNA methylation from 508 glioma patients: two shared factors separate the three subtypes; data on [Zenodo](https://doi.org/10.5281/zenodo.24845847) | R, renv, MOFA+, DIABLO |
-| [hybrid_genome_assembly_guide](https://github.com/shabrozkhanbaloch/hybrid_genome_assembly_guide) | Bacterial genomes from Illumina + Nanopore reads, as bash scripts or a Nextflow workflow (10 and 4 contigs) | Bash, Nextflow |
+Data on Zenodo: [lung cancer](https://doi.org/10.5281/zenodo.24509337) · [glioma](https://doi.org/10.5281/zenodo.24845847)
 
-## Background
+<img src="art/push.svg" width="100%" alt="git push origin main: five projects, every result reruns from the raw data.">
 
-- **MSc Bioinformatics, Distinction**, University of West London, 2026
-- **BSc (Hons) Computing, First Class**, Arden University, 2024, with the Arden Achiever Prize
-- **HND Computing**, New City College, 2020
-- **Bioinformatics ka Chilla**, Codanics: a one-year hands-on course, 2025 to 2026
-
-## Tools
-
-`R` `Python` `Bash` `Nextflow` `Docker` `conda` `renv` `Make` `pytest`
-`DESeq2` `READemption` `MOFA+` `DIABLO` `Unicycler` `Bakta` `CheckM2`
-`BUSCO` `QUAST` `Plassembler` `ABRicate` `geNomad`
-
----
-
-**Open to work** in bioinformatics or computational biology, in London or
-remote. The quickest way to reach me is
-[LinkedIn](https://www.linkedin.com/in/shabroz-khan-baloch).
+**Open to work** in bioinformatics or computational biology, in London, remote or the EU, and to projects by quotation.
